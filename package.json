@@ -1,0 +1,6 @@
+{
+  "name": "voice-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Native voice input (local Whisper) and response-only text-to-speech (Kokoro) for OpenCode Desktop."
+}
